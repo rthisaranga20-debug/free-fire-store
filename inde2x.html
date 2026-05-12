@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro FF Store | Premium Accounts</title>
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #ff4b2b;
+            --secondary-color: #ff416c;
+            --bg-dark: #0f0c29;
+            --card-bg: #1e1e2f;
+            --text-light: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+            color: var(--text-light);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Navbar Section */
+        nav {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: url('https://wallpaperaccess.com/full/1531501.jpg') no-repeat center center/cover;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; color: var(--primary-color); }
+
+        /* Products Grid */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: 0.4s;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 75, 43, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .badge {
+            background: var(--primary-color);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .card h3 { margin: 15px 0 5px; font-size: 1.4rem; }
+        
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        .features li { margin-bottom: 5px; }
+        .features i { color: var(--primary-color); margin-right: 8px; }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #00ff88;
+            margin-bottom: 20px;
+        }
+
+        .btn-buy {
+            display: block;
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-buy:hover { opacity: 0.9; letter-spacing: 1px; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Rasiya <span style="color: white;">Store</span></div>
+    <div>
+        <i class="fab fa-whatsapp" style="color: #25D366; font-size: 1.5rem;"></i>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Premium FF Accounts</h1>
+        <p>ලංකාවේ විශ්වාසවන්තම සහ අඩුම මිලට ගිණුම් ලබාගත හැකි තැන.</p>
+    </div>
+</section>
+
+<div class="container">
+    <!-- Account 1 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=500" alt="Account">
+        <div class="card-body">
+            <span class="badge">TOP SELLING</span>
+            <h3>Level 75 - Hip Hop Bundle</h3>
+            <ul class="features">
+                <li><i class="fas fa-check-circle"></i> S1 & S2 Elite Passes</li>
+                <li><i class="fas fa-check-circle"></i> 5 Evolvable Gun Skins</li>
+                <li><i class="fas fa-check-circle"></i> Full Safe Account</li>
+            </ul>
+            <div class="price">Rs. 12,500</div>
+            <a href="https://wa.me/947XXXXXXXX?text=I%20want%20to%20buy%20Level%2075%20Account" class="btn-buy">Buy via WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Account 2 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=500" alt="Account">
+        <div class="card-body">
+            <span class="badge">HOT DEAL</span>
+            <h3>Level 60 - Rare Skins</h3>
+            <ul class="features">
+                <li><i class="fas fa-check-circle"></i> Criminal Bundle (Red)</li>
+                <li><i class="fas fa-check-circle"></i> 400+ Badges</li>
+                <li><i class="fas fa-check-circle"></i> FB Login</li>
+            </ul>
+            <div class="price">Rs. 4,500</div>
+            <a href="https://wa.me/947XXXXXXXX?text=I%20want%20to%20buy%20Level%2060%20Account" class="btn-buy">Buy via WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Account 3 -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1614027164847-1b2809eb189d?auto=format&fit=crop&q=80&w=500" alt="Account">
+        <div class="card-body">
+            <span class="badge">BUDGET</span>
+            <h3>Level 50 - Starter Pack</h3>
+            <ul class="features">
+                <li><i class="fas fa-check-circle"></i> Good KD Rate</li>
+                <li><i class="fas fa-check-circle"></i> Alok & Chrono Unlocked</li>
+                <li><i class="fas fa-check-circle"></i> 100% Secure</li>
+            </ul>
+            <div class="price">Rs. 1,800</div>
+            <a href="https://wa.me/947XXXXXXXX?text=I%20want%20to%20buy%20Level%2050%20Account" class="btn-buy">Buy via WhatsApp</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Play of Rasiya Store. All Rights Reserved.</p>
+    <p style="font-size: 0.8rem; color: #666;">Designed for Gamers by Rasiya</p>
+</footer>
+
+</body>
+</html>
